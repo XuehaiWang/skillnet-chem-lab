@@ -1,0 +1,36 @@
+{
+  "skill_input": {
+    "layout_code": "T-3:27",
+    "unit_column": 27,
+    "unit_row": 2,
+    "substance": "4A MS",
+    "add_weight": 20.0,
+    "unit": "mg"
+  },
+  "resource_info": {
+    "layout_code": "W1-3:1",
+    "working_code": "",
+    "source_layout_code": "W1-3:1",
+    "resource_type": "DHP30_V2",
+    "substance": "4A MS",
+    "initial_volume": 0.0,
+    "initial_weight": 5000.0,
+    "cur_volume": 0.0,
+    "cur_weight": 3709.48,
+    "unit": "g",
+    "created_at": 1773739859,
+    "updated_at": 1774858541,
+    "editor": "<redacted>",
+    "status": 0,
+    "available_volume": 0.0,
+    "available_weight": 5000.0,
+    "tray_QR_code": "DHP30_V2_04",
+    "QR_code": "",
+    "fid": 30429,
+    "chemical_id": 189,
+    "material_batch_number": null,
+    "color": null,
+    "with_cap": 0,
+    "used": false
+  }
+}

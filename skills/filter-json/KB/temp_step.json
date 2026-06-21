@@ -1,0 +1,11 @@
+{
+  "skill_input": {
+    "layout_code": "T-3:9",
+    "unit_column": 9,
+    "unit_row": 3,
+    "add_volume": 20,
+    "unit": "uL",
+    "dst_pos": "W3-5:9"
+  },
+  "resource_info": null
+}

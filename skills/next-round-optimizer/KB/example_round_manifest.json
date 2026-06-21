@@ -1,0 +1,42 @@
+{
+  "run_id": "ata_demo_20260501",
+  "round_id": 1,
+  "records": [
+    {
+      "sample_name": "ATA-260412-1",
+      "vial": "2:A,1",
+      "condition_id": "r1-c01",
+      "layout_code": "T-3:27",
+      "task_id": 12001,
+      "metal_salt_1": "CuBr",
+      "metal_salt_2": "AgOTf",
+      "chiral_amine": "bis_3_5_dimethylphenyl_prolinol",
+      "molecular_sieve": "4A MS 20.00 mg",
+      "solvent": "toluene"
+    },
+    {
+      "sample_name": "ATA-260412-2",
+      "vial": "2:A,2",
+      "condition_id": "r1-c02",
+      "layout_code": "T-3:28",
+      "task_id": 12001,
+      "metal_salt_1": "CuBr",
+      "metal_salt_2": "AgOTf",
+      "chiral_amine": "silyl_dp_prolinol",
+      "molecular_sieve": "4A MS 20.00 mg",
+      "solvent": "TFE"
+    },
+    {
+      "sample_name": "ATA-260412-3",
+      "vial": "2:A,3",
+      "condition_id": "r1-c03",
+      "layout_code": "T-3:29",
+      "task_id": 12001,
+      "metal_salt_1": "AuSIPrNTf2",
+      "metal_salt_2": "none",
+      "chiral_amine": "binaphthyl_prolinol",
+      "molecular_sieve": "none",
+      "solvent": "Dioxane"
+    }
+  ]
+}

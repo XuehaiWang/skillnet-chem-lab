@@ -1,0 +1,6 @@
+batch_id,metal_salt_1,metal_salt_2,chiral_amine,molecular_sieve,solvent,yield,select_tag
+0,CuI,AgOTf,dp_prolinol,4A MS 20.00 mg,DCE,82,True
+0,CuBr,none,silyl_dp_prolinol,4A MS 20.00 mg,TFE,88,True
+0,AgOTf,none,binaphthyl_prolinol,none,MeCN,76,False
+0,CuBr,AgOTf,bis_3_5_dimethylphenyl_prolinol,4A MS 20.00 mg,toluene,90,True
+0,AuSIPrNTf2,none,bis_3_5_bistrifluoromethylphenyl_prolinol,none,Dioxane,84,True

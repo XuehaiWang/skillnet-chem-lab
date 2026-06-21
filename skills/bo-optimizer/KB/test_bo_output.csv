@@ -1,0 +1,5 @@
+metal_salt_1,metal_salt_2,chiral_amine,molecular_sieve,solvent
+DATA,DATA,DATA,DATA,DATA
+CuBr,none,bis_3_5_dimethylphenyl_prolinol,4A MS 20.00 mg,toluene
+CuBr,AgOTf,bis_3_5_dimethylphenyl_prolinol,4A MS 20.00 mg,TFE
+CuBr,AgOTf,silyl_dp_prolinol,4A MS 20.00 mg,toluene

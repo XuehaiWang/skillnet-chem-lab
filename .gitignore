@@ -1,0 +1,32 @@
+# Secrets
+.env
+.env.*
+
+# Per-experiment artifacts and run history
+/runs/**
+!/runs/.gitkeep
+
+# Per-skill scratch output
+/skills/*/output/**
+!/skills/*/output/.gitkeep
+
+# Live literature PDFs and per-run resource snapshots
+/skills/literature-experiment-recommender/KB/pdfs/*
+!/skills/literature-experiment-recommender/KB/pdfs/.gitkeep
+/skills/literature-experiment-recommender/KB/pdf_new/*
+!/skills/literature-experiment-recommender/KB/pdf_new/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.python-version
+.venv/
+.ruff_cache/
+.pytest_cache/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,10 @@
+# Core runtime dependencies for skillnet-chem-lab top-level orchestration.
+# Individual sub-skills may pull in additional packages; for the BO
+# optimiser see skills/bo-optimizer/scripts/bayesian_optimization/requirements.txt
+# and for chem-info-extractor see its scripts/text_to_bo/requirements.txt.
+
+requests>=2.31
+python-dotenv>=1.0
+openai>=1.30
+pyyaml>=6.0
+pandas>=2.0

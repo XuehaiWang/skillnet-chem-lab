@@ -1,0 +1,7 @@
+{
+  "exp_add_solid": "add-solid-json",
+  "exp_pipetting": "add-liquid-json",
+  "exp_magnetic_stirrer": "reaction-control-json",
+  "exp_filtering_samples": "filter-json",
+  "exp_high_filtering_samples": "high-filter-json"
+}

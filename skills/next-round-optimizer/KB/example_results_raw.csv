@@ -1,0 +1,4 @@
+sample_name,vial,layout_code,condition_id,status,yield,selected_peak,peak_std_amount,peak_c8allene1_amount,peak_c8alene2_amount,comment
+ATA-260412-1,"2:A,1",T-3:27,r1-c01,success,87,C8Allene1,100.0,87,,selected_peak=C8Allene1; peaks: C8Allene1=87.000
+ATA-260412-2,"2:A,2",T-3:28,r1-c02,success,72,C8Allene1,100.0,72,,selected_peak=C8Allene1; peaks: C8Allene1=72.000
+ATA-260412-3,"2:A,3",T-3:29,r1-c03,invalid,,,100.0,,,peak overlap
